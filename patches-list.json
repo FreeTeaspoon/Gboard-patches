@@ -1,5 +1,5 @@
 {
-  "version": "5.0.2-wispr.1",
+  "version": "5.0.2",
   "patches": [
     {
       "name": "AI Writing Tools",
